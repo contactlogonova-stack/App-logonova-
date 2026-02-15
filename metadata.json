@@ -1,0 +1,5 @@
+{
+  "name": "Logonova Studio",
+  "description": "Dashboard de gestion de paiements et facturation pour Logonova Agency avec intégration KKiaPay simulée.",
+  "requestFramePermissions": []
+}
